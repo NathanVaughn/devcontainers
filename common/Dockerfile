@@ -83,7 +83,7 @@ RUN mkdir -p /home/$USERNAME/.gnupg/ \
 
 # install oh-my-posh
 # renovate: datasource=github-releases depName=oh-my-posh packageName=JanDeDobbeleer/oh-my-posh
-ENV OMP_VERSION=v31.9.1
+ENV OMP_VERSION=v33.4.4
 RUN curl -s https://ohmyposh.dev/install.sh | bash -s -- -d /opt/ -v $OMP_VERSION \
  && echo 'eval "$(/opt/oh-my-posh init bash)"' >> ~/.bashrc
 
